@@ -29,4 +29,4 @@ A proposta atribui à vítima um direito próprio quanto à resposta penal do Es
 - [Consulte a ficha da proposição](proposicao.json).
 - Use a aba **Issues** para comentar ou perguntar. Para sugerir uma redação, envie uma **Pull request**.
 
-**Licença da proposição** — O texto desta proposição e sua justificação estão disponibilizados sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), permitindo sua reprodução, distribuição e adaptação, desde que sejam observadas as condições de atribuição de autoria e indicação das modificações realizadas.
+**Licença da proposição** — O texto desta proposição e sua justificação estão disponibilizados sob a licença [Apache License 2.0](LICENSE).
