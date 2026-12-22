@@ -8,7 +8,7 @@ Acrescenta o inciso LXXX ao art. 5º da Constituição Federal para assegurar à
 
 | Campo | Informação |
 | --- | --- |
-| Autoria | Thiago Mureebe Carrijo |
+| Autoria | Thiago M Carrijo |
 | Tema | Direito penal |
 | Tipo | PEC |
 | Esfera | Federal |
@@ -31,5 +31,5 @@ A proposta atribui à vítima um direito próprio quanto à resposta penal do Es
 
 ## Licença
 
-- **Textos:** A minuta, sua justificação e este README estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (Thiago Mureebe Carrijo), inclua o link para a licença e indique se fez mudanças.
+- **Textos:** A minuta, sua justificação e este README estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (Thiago M Carrijo), inclua o link para a licença e indique se fez mudanças.
 - **Código e modelo:** O modelo do repositório e sua infraestrutura (código, esquema e guia de uso) seguem a licença [Apache 2.0](LICENSE).
